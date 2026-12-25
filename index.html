@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ric Cabero — Marketing, account coordination and business growth portfolio.">
+  <title>Ric Cabero | Marketing & Business Growth</title>
+  <style>
+    :root {
+      --ink: #17221f;
+      --muted: #66736e;
+      --paper: #f6f7f3;
+      --white: #ffffff;
+      --green: #315c4b;
+      --lime: #d8ed9b;
+      --line: #dfe5df;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1100px, 90%); margin: auto; }
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .04em; }
+    .navlinks { display: flex; gap: 22px; flex-wrap: wrap; }
+    .navlinks a { text-decoration: none; color: var(--muted); font-size: .9rem; }
+    .hero { padding: 105px 0 90px; }
+    .eyebrow { color: var(--green); font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { max-width: 850px; margin: 18px 0; font-size: clamp(2.7rem, 7vw, 5.8rem); line-height: 1.02; letter-spacing: -.055em; }
+    .hero p { max-width: 690px; color: var(--muted); font-size: 1.15rem; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+    .btn { display: inline-block; padding: 12px 19px; border-radius: 4px; background: var(--green); color: white; text-decoration: none; font-weight: 700; }
+    .btn.alt { background: transparent; color: var(--green); border: 1px solid var(--green); }
+    section { padding: 76px 0; border-top: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: .7fr 1.3fr; gap: 35px; margin-bottom: 38px; }
+    h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.1; letter-spacing: -.04em; }
+    h3 { margin: 0 0 10px; font-size: 1.25rem; }
+    .section-head p, .muted { color: var(--muted); margin-top: 0; }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 34px; }
+    .stat, .card { background: var(--white); border: 1px solid var(--line); border-radius: 8px; padding: 25px; }
+    .stat strong { display: block; color: var(--green); font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1.1; }
+    .stat span { color: var(--muted); font-size: .92rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card p { color: var(--muted); margin-bottom: 0; }
+    .taglist { display: flex; flex-wrap: wrap; gap: 9px; }
+    .tag { padding: 8px 12px; background: #e9eee8; border-radius: 3px; color: #345446; font-size: .88rem; }
+    .role { margin-bottom: 30px; padding: 0 0 30px; border-bottom: 1px solid var(--line); }
+    .role:last-child { border-bottom: 0; }
+    .role-top { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .role-top span { color: var(--muted); font-size: .9rem; }
+    ul { padding-left: 20px; }
+    li { margin: 8px 0; }
+    .market { background: var(--green); color: white; }
+    .market .eyebrow, .market .muted { color: #d4e4d9; }
+    .market .card { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); }
+    .market .card p { color: #d4e4d9; }
+    footer { padding: 40px 0; color: var(--muted); }
+    .contact { background: var(--lime); padding: 48px; border-radius: 8px; }
+    .contact h2 { max-width: 650px; }
+    @media (max-width: 700px) {
+      .hero { padding: 75px 0 65px; }
+      .section-head { grid-template-columns: 1fr; gap: 15px; }
+      .grid, .stats { grid-template-columns: 1fr; }
+      .navlinks { gap: 12px; }
+      .contact { padding: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <div class="brand">RIC CABERO</div>
+        <div class="navlinks">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Selected work</a>
+          <a href="#skills">Capabilities</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero" style="border:0">
+        <div class="eyebrow">Marketing · Coordination · Growth</div>
+        <h1>Connecting marketing strategy with business growth.</h1>
+        <p>I’m Ric Cabero, a marketing professional with experience across Australian agency work and the Philippine market. I bring together campaign execution, content, digital platforms and practical market understanding to help teams move from ideas to measurable action.</p>
+        <div class="actions">
+          <a class="btn" href="#work">Explore my work</a>
+          <a class="btn alt" href="#contact">Get in touch</a>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-head">
+          <div class="eyebrow">01 / About</div>
+          <h2>A cross-market perspective, grounded in hands-on marketing.</h2>
+        </div>
+        <p class="muted">My experience combines work in an Australian marketing agency environment with hands-on experience supporting businesses in the Philippines. That combination helps me consider both brand and business objectives, while adapting communication and execution to different audiences.</p>
+        <p class="muted">I enjoy bringing structure to moving parts: understanding the goal, coordinating the work, keeping communication clear and reviewing what the results are telling us. I’m interested in account management because it brings those strengths together through relationships, organisation and commercial thinking.</p>
+      </section>
+
+      <section id="experience">
+        <div class="section-head">
+          <div class="eyebrow">02 / Experience</div>
+          <h2>Experience across agency and local business environments.</h2>
+        </div>
+
+        <div class="role">
+          <div class="role-top">
+            <div>
+              <h3>White Key Marketing — Australian Agency Experience</h3>
+              <div class="muted">Digital Marketing Specialist / Marketing Operations</div>
+            </div>
+            <span>Australia-focused agency · Current experience</span>
+          </div>
+          <ul>
+            <li>Contribute to digital marketing activity for an Australian agency working across multiple brands and service areas.</li>
+            <li>Support campaign, content and digital execution across channels such as Meta Ads, Google Ads, social media and web.</li>
+            <li>Work within a collaborative team environment where coordination, consistency and clear communication support delivery.</li>
+            <li>Build familiarity with Australian business audiences and the expectations of an agency serving a competitive market.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-top">
+            <div>
+              <h3>AZE Inc. / Prefab Davao</h3>
+              <div class="muted">Digital Marketing Manager</div>
+            </div>
+            <span>February 2021 – January 2025 · Philippines</span>
+          </div>
+          <ul>
+            <li>Led digital marketing and multimedia work, coordinating social media, creative production and marketing support with other teams.</li>
+            <li>Developed campaign content and Meta Ads activity to promote prefab housing and generate audience interest and enquiries.</li>
+            <li>Used retargeting and video storytelling as part of campaign execution and audience engagement.</li>
+            <li>Supported customer and company communications through email campaigns for birthdays, anniversaries and achievements.</li>
+            <li>Worked closely with local market needs, customer questions and the practical realities of promoting products in the Philippines.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="work">
+        <div class="section-head">
+          <div class="eyebrow">03 / Selected work</div>
+          <h2>Marketing work with clear objectives and outcomes.</h2>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <strong>1.4M</strong>
+            <span>Video views achieved by a prefab housing campaign.</span>
+          </div>
+          <div class="stat">
+            <strong>+78%</strong>
+            <span>Increase in leads reported during the campaign period.</span>
+          </div>
+        </div>
+        <div class="grid" style="margin-top:18px">
+          <article class="card">
+            <h3>Prefab Housing Campaign</h3>
+            <p>Supported a video-led Meta Ads campaign with retargeting to build awareness and encourage enquiries for prefab housing. Campaign reporting recorded 1.4 million views and a 78% increase in leads.</p>
+          </article>
+          <article class="card">
+            <h3>Customer Relationship Emails</h3>
+            <p>Supported email communications through Mailchimp, including birthday, anniversary and achievement messages designed to maintain customer relationships beyond the initial transaction.</p>
+          </article>
+          <article class="card">
+            <h3>Multi-brand Agency Marketing</h3>
+            <p>Built experience working in an agency environment with multiple brands and marketing needs, where consistency, coordination and channel execution are important.</p>
+          </article>
+          <article class="card">
+            <h3>Local Market Understanding</h3>
+            <p>Developed practical experience communicating with Philippine audiences and adapting marketing activity to local customer interests, context and business needs.</p>
+          </article>
+        </div>
+        <p class="muted" style="font-size:.85rem;margin-top:18px">Performance figures are based on campaign results from my previous role. They are presented as reported outcomes, not as a guarantee of future performance.</p>
+      </section>
+
+      <section class="market">
+        <div class="section-head">
+          <div class="eyebrow">04 / Cross-market perspective</div>
+          <h2>Understanding different markets is part of the value I bring.</h2>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h3>Australian agency environment</h3>
+            <p>Exposure to an Australian agency setting, multi-brand marketing activity and campaigns designed for Australian business audiences.</p>
+          </div>
+          <div class="card">
+            <h3>Philippine local market</h3>
+            <p>First-hand experience with local businesses, customer behaviour, resource considerations and the importance of practical, relatable communication.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-head">
+          <div class="eyebrow">05 / Capabilities</div>
+          <h2>From coordination and communication to campaign delivery.</h2>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h3>Account & project support</h3>
+            <p>Team coordination, task follow-through, stakeholder communication, organisation and keeping deliverables moving.</p>
+          </div>
+          <div class="card">
+            <h3>Marketing & business growth</h3>
+            <p>Campaign planning, audience understanding, content strategy, lead generation and performance review.</p>
+          </div>
+        </div>
+        <h3 style="margin:32px 0 15px">Tools and platforms</h3>
+        <div class="taglist">
+          <span class="tag">Meta Ads</span><span class="tag">Google Ads</span><span class="tag">LinkedIn Ads</span>
+          <span class="tag">Facebook Pixel</span><span class="tag">Google Analytics</span><span class="tag">Looker Studio</span>
+          <span class="tag">Semrush</span><span class="tag">Search Console</span><span class="tag">HubSpot</span>
+          <span class="tag">Mailchimp</span><span class="tag">Klaviyo</span><span class="tag">Apollo</span>
+          <span class="tag">Snov.io</span><span class="tag">Sprout Social</span><span class="tag">Canva</span>
+          <span class="tag">Photoshop</span><span class="tag">Premiere Pro</span><span class="tag">Lightroom</span>
+          <span class="tag">WordPress</span><span class="tag">Elementor</span><span class="tag">Squarespace</span>
+          <span class="tag">Notion</span>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <div class="eyebrow">06 / How I work</div>
+          <h2>Understand the goal. Coordinate the work. Improve the result.</h2>
+        </div>
+        <div class="grid">
+          <div class="card"><h3>01 — Understand</h3><p>Get clear on the business objective, audience, priorities and what success should look like.</p></div>
+          <div class="card"><h3>02 — Coordinate</h3><p>Keep communication, timelines, people and deliverables organised so work can move forward.</p></div>
+          <div class="card"><h3>03 — Execute</h3><p>Turn the plan into practical marketing activity across the right channels and formats.</p></div>
+          <div class="card"><h3>04 — Improve</h3><p>Review performance, identify opportunities and use what we learn to guide the next steps.</p></div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact">
+          <div class="eyebrow">Let’s connect</div>
+          <h2>Interested in working together?</h2>
+          <p>For opportunities in account management, marketing coordination and business growth, I’d be happy to connect.</p>
+          <div class="actions">
+            <a class="btn" href="mailto:YOUR_EMAIL@example.com">Email me</a>
+            <a class="btn alt" href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn profile</a>
+          </div>
+          <p style="font-size:.85rem;margin-top:22px">Replace the email address and LinkedIn URL with your own before publishing.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Ric Cabero · Marketing & Business Growth Portfolio</div>
+  </footer>
+</body>
+</html>
